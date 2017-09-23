@@ -1,0 +1,1 @@
+Fetches the BIN price from [Futbin](https://www.futbin.com) and displays it in the FUT Web App.
