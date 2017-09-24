@@ -1,0 +1,1 @@
+Removes sold auctions and presents a desktop notification that an item was sold.
