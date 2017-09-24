@@ -1,4 +1,4 @@
-Fetches the BIN price from [Futbin](https://www.futbin.com) and displays it in the FUT Web App on several screens.
+Fetches the BIN price from [Futbin](https://www.futbin.com) and displays it in the FUT Web App on several screens. The first time you use this script, it might ask you permissions to do a request to Futbin. Use "Always allow domain" to prevent getting this screen again.
 
 On the Transfer Search screen, the Futbin BIN price is added next to the market prices:
 ![Transfer Search Player Screen](https://github.com/Mardaneus86/futwebapp-tampermonkey/raw/master/images/transfer-search-player-screen.jpg)
