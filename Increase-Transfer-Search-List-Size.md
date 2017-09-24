@@ -1,0 +1,1 @@
+Increases the transfer search list size to 30 items instead of the normal 15.
