@@ -1,0 +1,1 @@
+When auctions expire, this script relists them automatically at the same price they were listed before. You also get a desktop notification when relisting occurs.
