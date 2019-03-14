@@ -1,3 +1,5 @@
+# Deprecated information (FIFA 18 method)
+
 If you want to create a new page within the FUT UI, there are some steps you have to be aware of. This article will explain how to do these things.
 
 ## Creating a page
