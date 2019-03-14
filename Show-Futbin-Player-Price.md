@@ -5,3 +5,6 @@ On the Transfer Search screen, the Futbin BIN price is added next to the market 
 
 On the Club Search screen, the Futbin BIN price is added as well:
 ![Club Search Player Screen](https://github.com/Mardaneus86/futwebapp-tampermonkey/raw/master/images/club-search-player-screen.jpg)
+
+On the Squad and SBC screens, the Futbin BIN price per player is shown, along with the total price of the players on the pitch:
+![SBC Screen](https://github.com/Mardaneus86/futwebapp-tampermonkey/raw/master/images/sbc-futbin-value.jpg)
